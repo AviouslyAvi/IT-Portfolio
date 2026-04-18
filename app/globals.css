@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: 10 10 10;
+  --bone: 245 245 245;
+  --ash: 115 115 115;
+  --char: 38 38 38;
+  --signal: 245 165 36;
+}
+
+html,
+body {
+  background: rgb(var(--ink));
+  color: rgb(var(--bone));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    font-feature-settings: "ss01", "cv11";
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgb(var(--char));
+  }
+  ::-webkit-scrollbar-track {
+    background: rgb(var(--ink));
+  }
+}
+
+@layer utilities {
+  .label {
+    @apply font-mono text-[11px] uppercase tracking-[0.18em] text-ash;
+  }
+  .rule {
+    @apply border-t border-char;
+  }
+  .link-underline {
+    @apply relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-px after:bg-current after:origin-left after:scale-x-100 hover:after:scale-x-0 after:transition-transform after:duration-300;
+  }
+}
