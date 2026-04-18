@@ -20,10 +20,9 @@ export function Hero() {
 
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-6">
           <p className="md:col-span-5 max-w-readable text-lg leading-relaxed text-bone/90 md:text-xl">
-            Foundation-scale IT systems administrator.
-            C++ audio plugin developer.
-            I run identity, endpoint, and network operations for a Baltimore philanthropy by day —
-            and ship DSP, home-lab infrastructure, and sonic environments by night.
+            Foundation-scale IT systems administrator. Music producer. Home-lab operator.
+            I run identity, endpoint, and network operations for a Baltimore philanthropy —
+            and spend my off-hours in Ableton, Logic, and a Proxmox cluster.
           </p>
 
           <div className="md:col-span-4 md:col-start-9 flex flex-col gap-2">
@@ -36,12 +35,23 @@ export function Hero() {
               <span className="font-mono text-xs text-bone">Annie E. Casey Foundation</span>
             </div>
             <div className="flex justify-between border-t border-char pt-3">
-              <span className="label">Consulting</span>
-              <span className="font-mono text-xs text-bone">Lumora IT</span>
-            </div>
-            <div className="flex justify-between border-t border-char pt-3">
               <span className="label">Certs</span>
               <span className="font-mono text-xs text-bone">Sec+ · A+ · AZ-900*</span>
+            </div>
+            <div className="flex justify-between border-t border-char pt-3">
+              <span className="label">Studio</span>
+              <span className="font-mono text-xs text-bone">Ableton · Logic · FL · S1 · Reaper</span>
+            </div>
+            <div className="flex justify-between border-t border-char pt-3">
+              <span className="label">GitHub</span>
+              <a
+                href="https://github.com/AviouslyAvi"
+                target="_blank"
+                rel="noreferrer"
+                className="font-mono text-xs text-bone hover:text-signal transition-colors"
+              >
+                @AviouslyAvi ↗
+              </a>
             </div>
           </div>
         </div>

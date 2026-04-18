@@ -13,8 +13,8 @@ const tags = [
   "Docker",
   "Ubiquiti",
   "Pfsense",
-  "C++20 / JUCE 8",
-  "VST3",
+  "Ableton Live",
+  "Logic Pro 11",
 ];
 
 export function Identity() {
@@ -28,6 +28,7 @@ export function Identity() {
           <p className="max-w-readable text-2xl font-medium leading-tight text-bone md:text-3xl">
             Identity-first operator. Root-cause depth, not ticket-closer reflex.
             4+ years on mixed-OS fleets — one Baltimore foundation, four AmLaw firms.
+            Music producer off the clock.
           </p>
           <div className="mt-10 flex flex-wrap gap-x-2 gap-y-2">
             {tags.map((t) => (

@@ -5,29 +5,22 @@ export function Contact() {
         <div className="label md:col-span-3">§ 04 / Signal</div>
         <div className="md:col-span-9">
           <h2 className="font-sans text-display font-medium leading-[0.95] text-bone">
-            Got a fleet
+            Reach
             <br />
-            <span className="text-signal">in need of a closer?</span>
+            <span className="text-signal">out.</span>
           </h2>
           <p className="mt-8 max-w-readable text-lg text-bone/85 md:text-xl">
-            Lumora IT takes on identity, endpoint, network, and AV projects —
-            from single-site Ubiquiti deployments to multi-tenant Okta onboarding.
-            Board-room AV and white-glove executive support available.
+            Open to IT engagements at foundation or mid-firm scale —
+            identity + endpoint rollouts, network deployments, boardroom AV, Windows imaging.
+            Also happy to talk about audio, home-lab setups, or a good DAW argument.
           </p>
 
           <div className="mt-12 grid grid-cols-1 gap-px bg-char md:grid-cols-3">
             <a
-              href="mailto:admin@lumorait.com"
-              className="group flex flex-col gap-2 bg-ink p-6 transition-colors hover:bg-char"
-            >
-              <span className="label group-hover:text-signal">Consulting</span>
-              <span className="font-mono text-sm text-bone">admin@lumorait.com</span>
-            </a>
-            <a
               href="mailto:abenabram613@gmail.com"
               className="group flex flex-col gap-2 bg-ink p-6 transition-colors hover:bg-char"
             >
-              <span className="label group-hover:text-signal">Direct</span>
+              <span className="label group-hover:text-signal">Email</span>
               <span className="font-mono text-sm text-bone">abenabram613@gmail.com</span>
             </a>
             <a
@@ -38,6 +31,13 @@ export function Contact() {
             >
               <span className="label group-hover:text-signal">GitHub</span>
               <span className="font-mono text-sm text-bone">AviouslyAvi</span>
+            </a>
+            <a
+              href="tel:+14109290183"
+              className="group flex flex-col gap-2 bg-ink p-6 transition-colors hover:bg-char"
+            >
+              <span className="label group-hover:text-signal">Phone</span>
+              <span className="font-mono text-sm text-bone">410.929.0183</span>
             </a>
           </div>
         </div>

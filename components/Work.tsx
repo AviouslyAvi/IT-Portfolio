@@ -31,12 +31,12 @@ const projects: Project[] = [
   },
   {
     index: "003",
-    title: "Lumora IT — Segmented Ubiquiti Deployment",
-    role: "Principal Consultant",
+    title: "Segmented Ubiquiti Network — Client Site",
+    role: "Lead",
     year: "2025",
     scale: "Multi-VLAN client site",
     body:
-      "Designed and deployed a segmented Ubiquiti network for a Lumora client — Gateway, Router, Switch, wall-mounted APs, three isolated VLANs, IoT camera integration, traffic shaping. Under ongoing remote management.",
+      "Designed and deployed a segmented Ubiquiti network — Gateway, Router, Switch, wall-mounted APs, three isolated VLANs, IoT camera integration, and traffic shaping. Stood up three conference-room endpoints on Zoom Rooms / Teams / Google Meet alongside. Under ongoing remote management.",
     tech: ["Ubiquiti", "VLAN", "Traffic Shaping", "IoT Isolation"],
   },
   {
@@ -51,13 +51,13 @@ const projects: Project[] = [
   },
   {
     index: "005",
-    title: "ChainHost — VST3 Audio Plugin",
-    role: "Solo Engineer",
+    title: "ChainHost — VST3 Effect Plugin",
+    role: "Designer",
     year: "Ongoing",
-    scale: "C++20 / JUCE 8",
+    scale: "Ships on macOS",
     body:
-      "Authored a VST3 audio plugin in C++20 and JUCE 8 with parallel processing chains, MIDI-learnable macro knobs, tempo-synced LFOs, and a preset system. Ships on macOS as VST3 and standalone.",
-    tech: ["C++20", "JUCE 8", "DSP", "VST3", "MIDI"],
+      "Designed and shipped ChainHost — a VST3 effect plugin with parallel processing chains, MIDI-learnable macro knobs, tempo-synced LFOs, and a preset system. Distributed as VST3 and standalone on macOS.",
+    tech: ["VST3", "Standalone", "MIDI", "macOS"],
   },
   {
     index: "006",
