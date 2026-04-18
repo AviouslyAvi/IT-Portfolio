@@ -12,7 +12,8 @@ export function Contact() {
           <p className="mt-8 max-w-readable text-lg text-bone/85 md:text-xl">
             Open to IT engagements at foundation or mid-firm scale —
             identity + endpoint rollouts, network deployments, boardroom AV, Windows imaging.
-            Also happy to talk about audio, home-lab setups, or a good DAW argument.
+            Also offering audio mixing, sound design, and music production lessons.
+            Happy to talk DAWs or home-lab setups too.
           </p>
 
           <div className="mt-12 grid grid-cols-1 gap-px bg-char md:grid-cols-3">

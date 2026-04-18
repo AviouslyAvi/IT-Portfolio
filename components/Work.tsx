@@ -51,16 +51,6 @@ const projects: Project[] = [
   },
   {
     index: "005",
-    title: "ChainHost — VST3 Effect Plugin",
-    role: "Designer",
-    year: "Ongoing",
-    scale: "Ships on macOS",
-    body:
-      "Designed and shipped ChainHost — a VST3 effect plugin with parallel processing chains, MIDI-learnable macro knobs, tempo-synced LFOs, and a preset system. Distributed as VST3 and standalone on macOS.",
-    tech: ["VST3", "Standalone", "MIDI", "macOS"],
-  },
-  {
-    index: "006",
     title: "Proxmox Home Cluster",
     role: "Operator",
     year: "Ongoing",
@@ -68,6 +58,16 @@ const projects: Project[] = [
     body:
       "Personal Proxmox cluster running Docker + Portainer, self-hosted VPN, Pfsense router, PiHole, Cloudflare-fronted services, and GPU-passthrough Windows / macOS VMs. Self-hosting as a continuous education in infrastructure.",
     tech: ["Proxmox", "Docker", "Pfsense", "PiHole", "Cloudflare"],
+  },
+  {
+    index: "006",
+    title: "ChainHost — VST3 Effect Plugin",
+    role: "Designer",
+    year: "Ongoing",
+    scale: "Ships on macOS",
+    body:
+      "Designed and shipped ChainHost — a VST3 effect plugin with parallel processing chains, MIDI-learnable macro knobs, tempo-synced LFOs, and a preset system. Distributed as VST3 and standalone on macOS.",
+    tech: ["VST3", "Standalone", "MIDI", "macOS"],
   },
 ];
 

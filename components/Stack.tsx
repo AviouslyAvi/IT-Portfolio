@@ -42,13 +42,15 @@ const groups = [
     heading: "Studio & Sound",
     items: [
       "Ableton Live",
-      "Logic Pro 11",
       "FL Studio",
       "Studio One",
+      "Logic Pro 11",
       "Reaper",
+      "Audio mixing",
+      "Sound design",
+      "Music production (teaching)",
       "VST3 plugin design",
       "OBS Studio + nginx RTMP",
-      "Zoom Rooms + Neat Panels",
     ],
   },
 ];

@@ -14,7 +14,8 @@ const tags = [
   "Ubiquiti",
   "Pfsense",
   "Ableton Live",
-  "Logic Pro 11",
+  "FL Studio",
+  "Studio One",
 ];
 
 export function Identity() {

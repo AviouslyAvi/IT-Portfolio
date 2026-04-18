@@ -20,9 +20,9 @@ export function Hero() {
 
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-6">
           <p className="md:col-span-5 max-w-readable text-lg leading-relaxed text-bone/90 md:text-xl">
-            Foundation-scale IT systems administrator. Music producer. Home-lab operator.
+            Foundation-scale IT systems administrator. Home-lab operator. Music producer.
             I run identity, endpoint, and network operations for a Baltimore philanthropy —
-            and spend my off-hours in Ableton, Logic, and a Proxmox cluster.
+            and spend my off-hours in a Proxmox cluster and Ableton.
           </p>
 
           <div className="md:col-span-4 md:col-start-9 flex flex-col gap-2">
@@ -40,7 +40,7 @@ export function Hero() {
             </div>
             <div className="flex justify-between border-t border-char pt-3">
               <span className="label">Studio</span>
-              <span className="font-mono text-xs text-bone">Ableton · Logic · FL · S1 · Reaper</span>
+              <span className="font-mono text-xs text-bone">Ableton · FL · S1 · Logic · Reaper</span>
             </div>
             <div className="flex justify-between border-t border-char pt-3">
               <span className="label">GitHub</span>
