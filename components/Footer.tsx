@@ -11,8 +11,8 @@ export function Footer() {
             © {year} Avi Ben-Abram · Baltimore, MD
           </span>
         </div>
-        <div className="flex gap-6 font-mono text-[11px] uppercase tracking-[0.18em] text-ash">
-          <a href="#top" className="hover:text-signal">Top ↑</a>
+        <div className="flex items-center gap-6 font-mono text-[11px] uppercase tracking-[0.18em] text-ash">
+          <a href="#top" className="-my-2 py-2 hover:text-signal">Top ↑</a>
           <span>Built in public</span>
           <span>v0.1</span>
         </div>

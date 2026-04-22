@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+design-refs
+.claude
+NEXT_STEPS.md
+.DS_Store
+*.tsbuildinfo

@@ -6,11 +6,25 @@ type Project = {
   scale: string;
   body: string;
   tech: string[];
+  featured?: boolean;
+  links?: { label: string; href: string }[];
 };
 
 const projects: Project[] = [
   {
     index: "001",
+    title: "Premonition — Forward-Pulling Reverb",
+    role: "Designer / Builder",
+    year: "2026",
+    scale: "VST3 · AU · CLAP",
+    body:
+      "A reverb that reaches into the future — generating pre-impact swells that lead into a sound instead of trailing it. Built on iPlug2, C++ DSP, cross-platform across macOS (Universal) and Windows. Shapes anticipation, tension, and emotional momentum before the moment lands.",
+    tech: ["iPlug2", "C++ DSP", "VST3 / AU / CLAP", "macOS / Windows"],
+    featured: true,
+    links: [{ label: "GitHub", href: "https://github.com/AviouslyAvi/premonition" }],
+  },
+  {
+    index: "002",
     title: "Cisco Umbrella Fleet Rollout",
     role: "Co-Lead",
     year: "2025",
@@ -20,7 +34,7 @@ const projects: Project[] = [
     tech: ["Cisco Umbrella", "Mosyle", "ManageEngine", "Change Mgmt"],
   },
   {
-    index: "002",
+    index: "003",
     title: "Firm-Wide Zoom Outage — IPv6 Root Cause",
     role: "Lead Diagnostician",
     year: "2025",
@@ -30,7 +44,7 @@ const projects: Project[] = [
     tech: ["IPv6", "Network Forensics", "ManageEngine", "PowerShell"],
   },
   {
-    index: "003",
+    index: "004",
     title: "Segmented Ubiquiti Network — Client Site",
     role: "Lead",
     year: "2025",
@@ -40,7 +54,7 @@ const projects: Project[] = [
     tech: ["Ubiquiti", "VLAN", "Traffic Shaping", "IoT Isolation"],
   },
   {
-    index: "004",
+    index: "005",
     title: "Windows Imaging Pipeline",
     role: "Pipeline Owner",
     year: "2025",
@@ -50,7 +64,7 @@ const projects: Project[] = [
     tech: ["OSDImageCreator", "Zoho Desktop Central", "PowerShell", "Batch"],
   },
   {
-    index: "005",
+    index: "006",
     title: "Proxmox Home Cluster",
     role: "Operator",
     year: "Ongoing",
@@ -60,7 +74,7 @@ const projects: Project[] = [
     tech: ["Proxmox", "Docker", "Pfsense", "PiHole", "Cloudflare"],
   },
   {
-    index: "006",
+    index: "007",
     title: "ChainHost — VST3 Effect Plugin",
     role: "Designer",
     year: "Ongoing",
@@ -77,26 +91,28 @@ export function Work() {
       <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-12">
         <div className="label md:col-span-3">§ 02 / Selected Work</div>
         <h2 className="font-sans text-display font-medium leading-[0.95] text-bone md:col-span-9">
-          Operations,
-          <br />
-          <span className="text-ash">infrastructure, and signal.</span>
+          <span className="block">Operations,</span>
+          <span className="block text-ash">infrastructure, and signal.</span>
         </h2>
       </div>
 
       <ul className="divide-y divide-char border-y border-char">
         {projects.map((p) => (
-          <li key={p.index}>
+          <li key={p.index} className={p.featured ? "relative border-t-2 border-t-signal" : undefined}>
+            {p.featured && (
+              <span className="absolute left-0 top-3 label text-signal">★ Featured</span>
+            )}
             <article className="group grid grid-cols-1 gap-4 py-8 md:grid-cols-12 md:gap-6 md:py-10">
               <div className="flex items-baseline gap-3 md:col-span-3">
-                <span className="font-mono text-[11px] tracking-wider text-ash">{p.index}</span>
+                <span className={`font-mono text-[11px] tracking-wider ${p.featured ? "text-signal" : "text-ash"}`}>{p.index}</span>
                 <span className="label">{p.year}</span>
               </div>
 
               <div className="md:col-span-6">
-                <h3 className="font-sans text-2xl font-medium leading-tight text-bone transition-colors group-hover:text-signal md:text-3xl">
+                <h3 className={`font-sans font-medium leading-tight text-bone transition-colors group-hover:text-signal ${p.featured ? "text-3xl md:text-[34px]" : "text-2xl md:text-3xl"}`}>
                   {p.title}
                 </h3>
-                <p className="mt-3 max-w-readable text-sm leading-relaxed text-bone/75 md:text-base">
+                <p className="mt-3 max-w-readable text-[15px] leading-[1.6] text-bone/80 md:text-[17px]">
                   {p.body}
                 </p>
                 <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[11px] uppercase tracking-wider text-ash">
@@ -104,6 +120,21 @@ export function Work() {
                     <span key={t}>{t}</span>
                   ))}
                 </div>
+                {p.links && p.links.length > 0 && (
+                  <div className="mt-4 flex flex-wrap gap-4 font-mono text-[11px] uppercase tracking-wider">
+                    {p.links.map((l) => (
+                      <a
+                        key={l.href}
+                        href={l.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-bone underline underline-offset-4 transition-colors hover:text-signal"
+                      >
+                        {l.label} ↗
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
 
               <div className="flex flex-col gap-2 md:col-span-3 md:items-end md:text-right">

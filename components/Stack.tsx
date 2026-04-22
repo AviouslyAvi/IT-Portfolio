@@ -61,9 +61,8 @@ export function Stack() {
       <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-12">
         <div className="label md:col-span-3">§ 03 / Stack</div>
         <h2 className="font-sans text-display font-medium leading-[0.95] text-bone md:col-span-9">
-          What I run
-          <br />
-          <span className="text-ash">and what I build with.</span>
+          <span className="block">What I run</span>
+          <span className="block text-ash">and what I build with.</span>
         </h2>
       </div>
 
@@ -73,9 +72,9 @@ export function Stack() {
             <h3 className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-signal">
               {g.heading}
             </h3>
-            <ul className="flex flex-col gap-2">
+            <ul className="flex flex-col gap-2.5">
               {g.items.map((i) => (
-                <li key={i} className="text-sm leading-snug text-bone/85">
+                <li key={i} className="text-[15px] leading-[1.5] text-bone/90">
                   {i}
                 </li>
               ))}

@@ -5,7 +5,7 @@
 :root {
   --ink: 10 10 10;
   --bone: 245 245 245;
-  --ash: 115 115 115;
+  --ash: 140 140 140;
   --char: 38 38 38;
   --signal: 245 165 36;
 }
@@ -23,6 +23,11 @@ html {
 @layer base {
   body {
     font-feature-settings: "ss01", "cv11";
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--signal));
+    outline-offset: 3px;
+    border-radius: 2px;
   }
   ::-webkit-scrollbar {
     width: 8px;

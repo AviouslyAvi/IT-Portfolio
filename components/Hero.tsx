@@ -13,9 +13,8 @@ export function Hero() {
 
       <div className="mt-auto flex flex-col gap-12">
         <h1 className="font-sans text-giant font-medium text-bone">
-          Avi
-          <br />
-          Ben-Abram<span className="text-signal">.</span>
+          <span className="block">Avi</span>
+          <span className="block">Ben-Abram<span className="text-signal">.</span></span>
         </h1>
 
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-6">
@@ -43,14 +42,31 @@ export function Hero() {
               <span className="font-mono text-xs text-bone">Ableton · FL · S1 · Logic · Reaper</span>
             </div>
             <div className="flex justify-between border-t border-char pt-3">
+              <span className="label">Music</span>
+              <a
+                href="https://imavious.org"
+                target="_blank"
+                rel="noreferrer"
+                className="group -my-2 inline-flex items-center gap-1.5 py-2 font-mono text-xs text-signal hover:text-bone transition-colors"
+              >
+                <span className="relative after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-300 group-hover:after:scale-x-100">
+                  imavious.org
+                </span>
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
+              </a>
+            </div>
+            <div className="flex justify-between border-t border-char pt-3">
               <span className="label">GitHub</span>
               <a
                 href="https://github.com/AviouslyAvi"
                 target="_blank"
                 rel="noreferrer"
-                className="font-mono text-xs text-bone hover:text-signal transition-colors"
+                className="group -my-2 inline-flex items-center gap-1.5 py-2 font-mono text-xs text-signal hover:text-bone transition-colors"
               >
-                @AviouslyAvi ↗
+                <span className="relative after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-300 group-hover:after:scale-x-100">
+                  @AviouslyAvi
+                </span>
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
               </a>
             </div>
           </div>

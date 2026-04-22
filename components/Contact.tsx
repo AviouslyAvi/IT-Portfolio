@@ -5,9 +5,8 @@ export function Contact() {
         <div className="label md:col-span-3">§ 04 / Signal</div>
         <div className="md:col-span-9">
           <h2 className="font-sans text-display font-medium leading-[0.95] text-bone">
-            Reach
-            <br />
-            <span className="text-signal">out.</span>
+            <span className="block">Reach</span>
+            <span className="block text-signal">out.</span>
           </h2>
           <p className="mt-8 max-w-readable text-lg text-bone/85 md:text-xl">
             Open to IT engagements at foundation or mid-firm scale —
@@ -16,26 +15,33 @@ export function Contact() {
             Happy to talk DAWs or home-lab setups too.
           </p>
 
-          <div className="mt-12 grid grid-cols-1 gap-px bg-char md:grid-cols-3">
-            <a
-              href="mailto:abenabram613@gmail.com"
-              className="group flex flex-col gap-2 bg-ink p-6 transition-colors hover:bg-char"
-            >
-              <span className="label group-hover:text-signal">Email</span>
-              <span className="font-mono text-sm text-bone">abenabram613@gmail.com</span>
-            </a>
+          <a
+            href="mailto:abenabram613@gmail.com?subject=Q2%202026%20engagement"
+            className="group mt-12 flex flex-col gap-3 border-t-2 border-signal bg-char/30 p-8 transition-colors hover:bg-char/60 md:flex-row md:items-center md:justify-between"
+          >
+            <div className="flex flex-col gap-1">
+              <span className="label text-signal">Available · Q2 2026</span>
+              <span className="font-sans text-2xl font-medium text-bone md:text-3xl">
+                Start a conversation →
+              </span>
+              <span className="font-mono text-sm text-ash">abenabram613@gmail.com</span>
+            </div>
+            <span className="label hidden md:block">Click to email</span>
+          </a>
+
+          <div className="mt-8 grid grid-cols-1 gap-px bg-char md:grid-cols-2">
             <a
               href="https://github.com/AviouslyAvi"
               target="_blank"
               rel="noreferrer"
-              className="group flex flex-col gap-2 bg-ink p-6 transition-colors hover:bg-char"
+              className="group flex items-center justify-between gap-2 bg-ink p-5 transition-colors hover:bg-char"
             >
               <span className="label group-hover:text-signal">GitHub</span>
-              <span className="font-mono text-sm text-bone">AviouslyAvi</span>
+              <span className="font-mono text-sm text-bone">@AviouslyAvi ↗</span>
             </a>
             <a
               href="tel:+14109290183"
-              className="group flex flex-col gap-2 bg-ink p-6 transition-colors hover:bg-char"
+              className="group flex items-center justify-between gap-2 bg-ink p-5 transition-colors hover:bg-char"
             >
               <span className="label group-hover:text-signal">Phone</span>
               <span className="font-mono text-sm text-bone">410.929.0183</span>
