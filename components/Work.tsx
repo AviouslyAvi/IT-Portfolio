@@ -13,18 +13,6 @@ type Project = {
 const projects: Project[] = [
   {
     index: "001",
-    title: "Premonition — Forward-Pulling Reverb",
-    role: "Designer / Builder",
-    year: "2026",
-    scale: "VST3 · AU · CLAP",
-    body:
-      "A reverb that reaches into the future — generating pre-impact swells that lead into a sound instead of trailing it. Built on iPlug2, C++ DSP, cross-platform across macOS (Universal) and Windows. Shapes anticipation, tension, and emotional momentum before the moment lands.",
-    tech: ["iPlug2", "C++ DSP", "VST3 / AU / CLAP", "macOS / Windows"],
-    featured: true,
-    links: [{ label: "GitHub", href: "https://github.com/AviouslyAvi/premonition" }],
-  },
-  {
-    index: "002",
     title: "Cisco Umbrella Fleet Rollout",
     role: "Co-Lead",
     year: "2025",
@@ -32,9 +20,10 @@ const projects: Project[] = [
     body:
       "Co-led DNS-layer security rollout across mixed macOS + Windows fleet at a Baltimore foundation. Packaged Mac via Mosyle, Windows via ManageEngine / Zoho Desktop Central. Zero business disruption through cutover.",
     tech: ["Cisco Umbrella", "Mosyle", "ManageEngine", "Change Mgmt"],
+    featured: true,
   },
   {
-    index: "003",
+    index: "002",
     title: "Firm-Wide Zoom Outage — IPv6 Root Cause",
     role: "Lead Diagnostician",
     year: "2025",
@@ -44,7 +33,7 @@ const projects: Project[] = [
     tech: ["IPv6", "Network Forensics", "ManageEngine", "PowerShell"],
   },
   {
-    index: "004",
+    index: "003",
     title: "Segmented Ubiquiti Network — Client Site",
     role: "Lead",
     year: "2025",
@@ -54,7 +43,7 @@ const projects: Project[] = [
     tech: ["Ubiquiti", "VLAN", "Traffic Shaping", "IoT Isolation"],
   },
   {
-    index: "005",
+    index: "004",
     title: "Windows Imaging Pipeline",
     role: "Pipeline Owner",
     year: "2025",
@@ -64,7 +53,7 @@ const projects: Project[] = [
     tech: ["OSDImageCreator", "Zoho Desktop Central", "PowerShell", "Batch"],
   },
   {
-    index: "006",
+    index: "005",
     title: "Proxmox Home Cluster",
     role: "Operator",
     year: "Ongoing",
@@ -74,14 +63,40 @@ const projects: Project[] = [
     tech: ["Proxmox", "Docker", "Pfsense", "PiHole", "Cloudflare"],
   },
   {
-    index: "007",
-    title: "ChainHost — VST3 Effect Plugin",
-    role: "Designer",
-    year: "Ongoing",
-    scale: "Ships on macOS",
+    index: "006",
+    title: "Watch-Party — Cloudflare Worker Relay",
+    role: "Designer / Builder",
+    year: "2026",
+    scale: "Serverless · Multi-user",
     body:
-      "Designed and shipped ChainHost — a VST3 effect plugin with parallel processing chains, MIDI-learnable macro knobs, tempo-synced LFOs, and a preset system. Distributed as VST3 and standalone on macOS.",
-    tech: ["VST3", "Standalone", "MIDI", "macOS"],
+      "Teleparty-style synchronized watch party for any site with a video player. Chrome MV3 extension on the client, Cloudflare Worker + Durable Object relay on the backend. Play/pause/seek sync, admin-controlled playback, 128-bit room IDs with optional passphrase, in-app update banner. Serverless edge deploy — no servers to babysit.",
+    tech: ["Cloudflare Workers", "Durable Objects", "Chrome MV3", "TypeScript"],
+    links: [{ label: "GitHub", href: "https://github.com/AviouslyAvi/Watch-Party" }],
+  },
+  {
+    index: "007",
+    title: "Avious Claude Commands — Plugin Framework",
+    role: "Author / Maintainer",
+    year: "2026",
+    scale: "Personal automation",
+    body:
+      "Consolidated Claude Code plugin shipping slash commands, skills, and hooks for prompt engineering, transcript capture, workspace routing, and brand-voice polish. Python under the hood, distributed via Claude's plugin marketplace. The automation layer I use daily on top of every IT and music project in this portfolio.",
+    tech: ["Python", "Claude Code Plugins", "Hooks", "Slash Commands"],
+    links: [{ label: "GitHub", href: "https://github.com/AviouslyAvi/Avious-Claude-Commands" }],
+  },
+  {
+    index: "008",
+    title: "Audio engineering — Premonition & ChainHost",
+    role: "Designer / Builder",
+    year: "2026",
+    scale: "VST3 · AU · CLAP",
+    body:
+      "Two shipped audio plugins, off the clock. Premonition — a forward-pulling reverb that generates pre-impact swells leading into a sound. ChainHost — a VST3 effect host with parallel processing chains, MIDI-learnable macros, tempo-synced LFOs, preset system. iPlug2 / JUCE, C++ DSP, cross-platform macOS + Windows.",
+    tech: ["iPlug2 / JUCE", "C++ DSP", "VST3 / AU / CLAP", "macOS / Windows"],
+    links: [
+      { label: "Premonition", href: "https://github.com/AviouslyAvi/Premonition-VST" },
+      { label: "ChainHost", href: "https://github.com/AviouslyAvi/ChainHost-VST" },
+    ],
   },
 ];
 
@@ -91,8 +106,8 @@ export function Work() {
       <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-12">
         <div className="label md:col-span-3">§ 02 / Selected Work</div>
         <h2 className="font-sans text-display font-medium leading-[0.95] text-bone md:col-span-9">
-          <span className="block">Operations,</span>
-          <span className="block text-ash">infrastructure, and signal.</span>
+          <span className="block">Identity, endpoint, and cloud —</span>
+          <span className="block text-ash">with signal.</span>
         </h2>
       </div>
 
