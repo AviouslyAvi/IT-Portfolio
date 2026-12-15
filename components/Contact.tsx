@@ -16,11 +16,11 @@ export function Contact() {
           </p>
 
           <a
-            href="mailto:abenabram613@gmail.com?subject=Q2%202026%20engagement"
+            href="mailto:abenabram613@gmail.com?subject=Hello%20from%20it.imavious.org"
             className="group mt-12 flex flex-col gap-3 border-t-2 border-signal bg-char/30 p-8 transition-colors hover:bg-char/60 md:flex-row md:items-center md:justify-between"
           >
             <div className="flex flex-col gap-1">
-              <span className="label text-signal">Available · Q2 2026</span>
+              <span className="label text-signal">Open to new roles</span>
               <span className="font-sans text-2xl font-medium text-bone md:text-3xl">
                 Start a conversation →
               </span>

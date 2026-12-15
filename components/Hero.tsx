@@ -7,7 +7,7 @@ export function Hero() {
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-signal opacity-60" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-signal" />
           </span>
-          <span className="label">Available for consulting / Q2 2026</span>
+          <span className="label">Open to new roles</span>
         </div>
       </div>
 
@@ -20,8 +20,8 @@ export function Hero() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-6">
           <p className="md:col-span-5 max-w-readable text-lg leading-relaxed text-bone/90 md:text-xl">
             Foundation-scale IT systems administrator. Home-lab operator. Music producer.
-            I run identity, endpoint, and network operations for a Baltimore philanthropy —
-            and spend my off-hours in a Proxmox cluster and Ableton.
+            I run identity, endpoint, and network operations for a Baltimore philanthropy,
+            and I build and run <a href="/convergence" className="text-signal underline underline-offset-4 hover:text-bone">Convergence</a>, a live collaborative music studio.
           </p>
 
           <div className="md:col-span-4 md:col-start-9 flex flex-col gap-2">

@@ -13,89 +13,122 @@ type Project = {
 const projects: Project[] = [
   {
     index: "001",
-    title: "Cisco Umbrella Fleet Rollout",
-    role: "Co-Lead",
-    year: "2025",
-    scale: "~100–300 endpoints",
+    title: "Convergence: a Live Collaborative DAW",
+    role: "Designer / Builder / Operator",
+    year: "2026",
+    scale: "Browser + desktop · 2 Linux VPSs",
     body:
-      "Co-led DNS-layer security rollout across mixed macOS + Windows fleet at a Baltimore foundation. Packaged Mac via Mosyle, Windows via ManageEngine / Zoho Desktop Central. Zero business disruption through cutover.",
-    tech: ["Cisco Umbrella", "Mosyle", "ManageEngine", "Change Mgmt"],
+      "A browser music studio where several people edit one song live, share plugins, record a remote artist and sync a running Ableton Live set. I built it and run it on two Linux servers I hardened myself: SSH keys only, fail2ban, a default-deny firewall, sandboxed services, nightly backups with restore drills.",
+    tech: ["Node.js", "WebRTC", "Web Audio", "Electron", "Caddy", "Cloudflare R2"],
     featured: true,
+    links: [
+      { label: "Try it as a guest", href: "https://app.convergencedaw.com/try?r=portfolio" },
+      { label: "Case study", href: "/convergence" },
+    ],
   },
   {
     index: "002",
-    title: "Firm-Wide Zoom Outage — IPv6 Root Cause",
+    title: "Cisco Umbrella Fleet Rollout",
+    role: "Co-Lead",
+    year: "2025",
+    scale: "300+ endpoints",
+    body:
+      "Co-led a DNS-layer security rollout across a mixed macOS and Windows fleet at a Baltimore foundation. Packaged Mac via Mosyle and Windows via ManageEngine / Zoho Desktop Central, with no business disruption through cutover.",
+    tech: ["Cisco Umbrella", "Mosyle", "ManageEngine", "Change Mgmt"],
+  },
+  {
+    index: "003",
+    title: "10 Gb Circuit Cutover Across Two Buildings",
+    role: "Co-Planner / Cutover",
+    year: "2025",
+    scale: "9 floors · ~1,000 runs",
+    body:
+      "Co-planned the move to a 10 Gb circuit with a network engineer and configured the cutover. Swapped SFP modules and moved the uplink to fiber with the ISP, re-patched nearly 1,000 network runs over about three days per building, then checked every room.",
+    tech: ["Fiber / SFP", "Patch Panels", "Cisco Meraki", "ISP Coordination"],
+  },
+  {
+    index: "004",
+    title: "Firm-Wide Zoom Outage: IPv6 Root Cause",
     role: "Lead Diagnostician",
     year: "2025",
     scale: "Foundation-wide",
     body:
-      "Diagnosed a firm-wide Zoom failure as an IPv6 network-layer issue through cross-endpoint reproduction. Partnered on a scripted remediation via ManageEngine that restored reliable Zoom across the fleet. The depth that separates a sysadmin from a ticket-closer.",
+      "Diagnosed a foundation-wide Zoom failure as an IPv6 network-layer issue through cross-endpoint reproduction, then partnered on a scripted fix via ManageEngine that restored reliable calls across the fleet.",
     tech: ["IPv6", "Network Forensics", "ManageEngine", "PowerShell"],
   },
   {
-    index: "003",
-    title: "Segmented Ubiquiti Network — Client Site",
+    index: "005",
+    title: "Client Outage Root Cause: UniFi STP + RF",
+    role: "Consultant",
+    year: "2026",
+    scale: "Client site",
+    body:
+      "A client kept dropping offline behind SFP-loss and STP-flapping alerts. A read-only UniFi API probe script I wrote showed two causes: STP edge and auto-recovery safeguards were off, and every access point shared one 2.4 GHz channel. Fixed both, re-planned the channels and wrote the incident report.",
+    tech: ["Ubiquiti UniFi", "STP", "RF Planning", "bash + UniFi API"],
+  },
+  {
+    index: "006",
+    title: "Segmented Ubiquiti Network: Client Site",
     role: "Lead",
     year: "2025",
     scale: "Multi-VLAN client site",
     body:
-      "Designed and deployed a segmented Ubiquiti network — Gateway, Router, Switch, wall-mounted APs, three isolated VLANs, IoT camera integration, and traffic shaping. Stood up three conference-room endpoints on Zoom Rooms / Teams / Google Meet alongside. Under ongoing remote management.",
-    tech: ["Ubiquiti", "VLAN", "Traffic Shaping", "IoT Isolation"],
+      "Designed and deployed a segmented Ubiquiti network: gateway, switch, wall-mounted APs, three isolated VLANs, IoT camera integration and traffic shaping. Built the client's Microsoft 365 tenant from scratch, with Teams Rooms on Poly cameras. Under ongoing remote management.",
+    tech: ["Ubiquiti", "VLAN", "Microsoft 365", "Teams Rooms"],
   },
   {
-    index: "004",
+    index: "007",
     title: "Windows Imaging Pipeline",
     role: "Pipeline Owner",
     year: "2025",
     scale: "Full lifecycle",
     body:
-      "Own the Windows imaging pipeline built on OSDImageCreator and Zoho Desktop Central — provisioning, refresh, wipe, re-image. End-to-end endpoint lifecycle for the foundation's Windows fleet.",
+      "Own the Windows imaging pipeline built on OSDImageCreator and Zoho Desktop Central: provisioning, refresh, wipe and re-image across the foundation's Windows fleet.",
     tech: ["OSDImageCreator", "Zoho Desktop Central", "PowerShell", "Batch"],
   },
   {
-    index: "005",
+    index: "008",
     title: "Proxmox Home Cluster",
     role: "Operator",
     year: "Ongoing",
     scale: "Multi-VM infra",
     body:
-      "Personal Proxmox cluster running Docker + Portainer, self-hosted VPN, Pfsense router, PiHole, Cloudflare-fronted services, and GPU-passthrough Windows / macOS VMs. Self-hosting as a continuous education in infrastructure.",
+      "Personal Proxmox cluster running Docker + Portainer, a self-hosted VPN, Pfsense, PiHole, Cloudflare-fronted services and GPU-passthrough Windows / macOS VMs. Self-hosting as a continuous education in infrastructure.",
     tech: ["Proxmox", "Docker", "Pfsense", "PiHole", "Cloudflare"],
   },
   {
-    index: "006",
-    title: "Watch-Party — Cloudflare Worker Relay",
+    index: "009",
+    title: "Watch-Party: Cloudflare Worker Relay",
     role: "Designer / Builder",
     year: "2026",
     scale: "Serverless · Multi-user",
     body:
-      "Teleparty-style synchronized watch party for any site with a video player. Chrome MV3 extension on the client, Cloudflare Worker + Durable Object relay on the backend. Play/pause/seek sync, admin-controlled playback, 128-bit room IDs with optional passphrase, in-app update banner. Serverless edge deploy — no servers to babysit.",
+      "Synchronized watch party for any site with a video player. Chrome MV3 extension on the client, Cloudflare Worker + Durable Object relay on the backend, 128-bit room IDs with an optional passphrase. Serverless edge deploy with no servers to babysit.",
     tech: ["Cloudflare Workers", "Durable Objects", "Chrome MV3", "TypeScript"],
     links: [{ label: "GitHub", href: "https://github.com/AviouslyAvi/Watch-Party" }],
   },
   {
-    index: "007",
-    title: "Avious Claude Commands — Plugin Framework",
+    index: "010",
+    title: "Avious Claude Commands: Plugin Framework",
     role: "Author / Maintainer",
     year: "2026",
     scale: "Personal automation",
     body:
-      "Consolidated Claude Code plugin shipping slash commands, skills, and hooks for prompt engineering, transcript capture, workspace routing, and brand-voice polish. Python under the hood, distributed via Claude's plugin marketplace. The automation layer I use daily on top of every IT and music project in this portfolio.",
+      "Claude Code plugin with slash commands, skills and hooks for prompt engineering, transcript capture, workspace routing and voice polish. The automation layer I use on every project here, and the same approach I teach colleagues: 30+ people coached one-on-one on AI workflows.",
     tech: ["Python", "Claude Code Plugins", "Hooks", "Slash Commands"],
     links: [{ label: "GitHub", href: "https://github.com/AviouslyAvi/Avious-Claude-Commands" }],
   },
   {
-    index: "008",
-    title: "Audio engineering — Premonition & ChainHost",
+    index: "011",
+    title: "Music Tools: Plugins, Live Extensions, Fretbuddy",
     role: "Designer / Builder",
     year: "2026",
-    scale: "VST3 · AU · CLAP",
+    scale: "VST3 · AU · CLAP · Web",
     body:
-      "Two shipped audio plugins, off the clock. Premonition — a forward-pulling reverb that generates pre-impact swells leading into a sound. ChainHost — a VST3 effect host with parallel processing chains, MIDI-learnable macros, tempo-synced LFOs, preset system. iPlug2 / JUCE, C++ DSP, cross-platform macOS + Windows.",
-    tech: ["iPlug2 / JUCE", "C++ DSP", "VST3 / AU / CLAP", "macOS / Windows"],
+      "Premonition, a reverse-reverb riser plugin, and ChainHost, a parallel-chain effect host. Ableton Live extensions for sample matching and an articulation-aware piano roll. Fretbuddy, a fretboard rhythm game with live pitch detection that I built to learn the guitar neck.",
+    tech: ["iPlug2 / JUCE", "TypeScript", "Web Audio", "Pitch Detection"],
     links: [
-      { label: "Premonition", href: "https://github.com/AviouslyAvi/Premonition-VST" },
-      { label: "ChainHost", href: "https://github.com/AviouslyAvi/ChainHost-VST" },
+      { label: "Fretbuddy", href: "https://fretbuddy.avious.co" },
     ],
   },
 ];
@@ -106,8 +139,8 @@ export function Work() {
       <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-12">
         <div className="label md:col-span-3">§ 02 / Selected Work</div>
         <h2 className="font-sans text-display font-medium leading-[0.95] text-bone md:col-span-9">
-          <span className="block">Identity, endpoint, and cloud —</span>
-          <span className="block text-ash">with signal.</span>
+          <span className="block">Identity, endpoint, network,</span>
+          <span className="block text-ash">and the things I build.</span>
         </h2>
       </div>
 
@@ -141,11 +174,11 @@ export function Work() {
                       <a
                         key={l.href}
                         href={l.href}
-                        target="_blank"
-                        rel="noreferrer"
+                        target={l.href.startsWith("http") ? "_blank" : undefined}
+                        rel={l.href.startsWith("http") ? "noreferrer" : undefined}
                         className="text-bone underline underline-offset-4 transition-colors hover:text-signal"
                       >
-                        {l.label} ↗
+                        {l.label} {l.href.startsWith("http") ? "↗" : "→"}
                       </a>
                     ))}
                   </div>

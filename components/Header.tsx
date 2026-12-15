@@ -12,6 +12,7 @@ export function Header() {
           aria-label="Primary"
           className="hidden gap-6 font-mono text-[11px] uppercase tracking-[0.2em] text-bone md:flex"
         >
+          <a href="/convergence" className="link-underline -my-2 py-2 px-1">Convergence</a>
           <a href="#work" className="link-underline -my-2 py-2 px-1">Work</a>
           <a href="#stack" className="link-underline -my-2 py-2 px-1">Stack</a>
           <a href="#contact" className="link-underline -my-2 py-2 px-1">Contact</a>
