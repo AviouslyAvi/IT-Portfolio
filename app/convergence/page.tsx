@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     description:
       "Several people, one song, edited live in the browser. Designed, built and operated by Avi Ben-Abram.",
     url: "https://it.imavious.org/convergence",
-    images: [{ url: "/convergence/together.jpg", width: 1600, height: 1000 }],
+    images: [{ url: "/convergence/together.jpg", width: 2000, height: 900 }],
   },
 };
 
@@ -36,7 +36,7 @@ const features = [
     body:
       "An engineer records a remote artist through a WebRTC recording plugin I built and then folded into the app. The artist hears the session, the count-in and the click, and the take lands in the engineer's song.",
     img: "/convergence/booth.jpg",
-    alt: "A remote recording take with a count-in and the artist's booth controls",
+    alt: "A remote singer's take recording live into the Vocals track, with the singer's booth controls",
   },
   {
     title: "A real mixer and editor",
