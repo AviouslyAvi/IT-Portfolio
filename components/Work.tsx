@@ -48,7 +48,7 @@ const projects: Project[] = [
   },
   {
     index: "004",
-    title: "Firm-Wide Zoom Outage: IPv6 Root Cause",
+    title: "Foundation-Wide Zoom Outage: IPv6 Root Cause",
     role: "Lead Diagnostician",
     year: "2025",
     scale: "Foundation-wide",
@@ -93,8 +93,8 @@ const projects: Project[] = [
     year: "Ongoing",
     scale: "Multi-VM infra",
     body:
-      "Personal Proxmox cluster running Docker + Portainer, a self-hosted VPN, Pfsense, PiHole, Cloudflare-fronted services and GPU-passthrough Windows / macOS VMs. Self-hosting as a continuous education in infrastructure.",
-    tech: ["Proxmox", "Docker", "Pfsense", "PiHole", "Cloudflare"],
+      "Personal Proxmox cluster running Docker + Portainer, a self-hosted VPN, pfSense, PiHole, Cloudflare-fronted services and GPU-passthrough Windows / macOS VMs. Self-hosting as a continuous education in infrastructure.",
+    tech: ["Proxmox", "Docker", "pfSense", "PiHole", "Cloudflare"],
   },
   {
     index: "009",

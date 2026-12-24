@@ -12,7 +12,7 @@ const tags = [
   "Proxmox",
   "Docker",
   "Ubiquiti",
-  "Pfsense",
+  "pfSense",
   "Ableton Live",
   "FL Studio",
   "Studio One",
