@@ -19,7 +19,7 @@ const groups = [
       "Cloudflare Workers + Durable Objects",
       "Cloudflare R2 / DNS",
       "Proxmox + Docker + Portainer",
-      "Pfsense, PiHole",
+      "pfSense, PiHole",
       "GPU passthrough VMs",
       "GitHub Actions CI/CD",
       "PowerShell, bash, Windows batch",

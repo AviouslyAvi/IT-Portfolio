@@ -48,7 +48,7 @@ const projects: Project[] = [
   },
   {
     index: "004",
-    title: "Firm-Wide Zoom Outage: IPv6 Root Cause",
+    title: "Foundation-Wide Zoom Outage: IPv6 Root Cause",
     role: "Lead Diagnostician",
     year: "2025",
     scale: "Foundation-wide",
@@ -63,7 +63,7 @@ const projects: Project[] = [
     year: "2026",
     scale: "Client site",
     body:
-      "A client kept dropping offline behind SFP-loss and STP-flapping alerts. A read-only UniFi API probe script I wrote showed two causes: STP edge and auto-recovery safeguards were off, and every access point shared one 2.4 GHz channel. Fixed both, re-planned the channels and wrote the incident report.",
+      "A client kept dropping offline behind SFP-loss and STP-flapping alerts. A read-only UniFi API probe script I wrote showed three causes: STP edge and auto-recovery safeguards were off, a fibre link on a PoE switch was failing, and every access point shared one 2.4 GHz channel. Fixed all three, re-planned the channels and wrote the incident report.",
     tech: ["Ubiquiti UniFi", "STP", "RF Planning", "bash + UniFi API"],
   },
   {
@@ -93,8 +93,8 @@ const projects: Project[] = [
     year: "Ongoing",
     scale: "Multi-VM infra",
     body:
-      "Personal Proxmox cluster running Docker + Portainer, a self-hosted VPN, Pfsense, PiHole, Cloudflare-fronted services and GPU-passthrough Windows / macOS VMs. Self-hosting as a continuous education in infrastructure.",
-    tech: ["Proxmox", "Docker", "Pfsense", "PiHole", "Cloudflare"],
+      "Personal Proxmox cluster running Docker + Portainer, a self-hosted VPN, pfSense, PiHole, Cloudflare-fronted services and GPU-passthrough Windows / macOS VMs. Self-hosting as a continuous education in infrastructure.",
+    tech: ["Proxmox", "Docker", "pfSense", "PiHole", "Cloudflare"],
   },
   {
     index: "009",

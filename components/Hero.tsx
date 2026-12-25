@@ -44,13 +44,13 @@ export function Hero() {
             <div className="flex justify-between border-t border-char pt-3">
               <span className="label">Music</span>
               <a
-                href="https://imavious.org"
+                href="https://avious.co"
                 target="_blank"
                 rel="noreferrer"
                 className="group -my-2 inline-flex items-center gap-1.5 py-2 font-mono text-xs text-signal hover:text-bone transition-colors"
               >
                 <span className="relative after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-300 group-hover:after:scale-x-100">
-                  imavious.org
+                  avious.co
                 </span>
                 <span aria-hidden className="inline-block transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
               </a>
