@@ -63,7 +63,7 @@ const projects: Project[] = [
     year: "2026",
     scale: "Client site",
     body:
-      "A client kept dropping offline behind SFP-loss and STP-flapping alerts. A read-only UniFi API probe script I wrote showed two causes: STP edge and auto-recovery safeguards were off, and every access point shared one 2.4 GHz channel. Fixed both, re-planned the channels and wrote the incident report.",
+      "A client kept dropping offline behind SFP-loss and STP-flapping alerts. A read-only UniFi API probe script I wrote showed three causes: STP edge and auto-recovery safeguards were off, a fibre link on a PoE switch was failing, and every access point shared one 2.4 GHz channel. Fixed all three, re-planned the channels and wrote the incident report.",
     tech: ["Ubiquiti UniFi", "STP", "RF Planning", "bash + UniFi API"],
   },
   {

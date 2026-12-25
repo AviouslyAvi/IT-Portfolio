@@ -16,7 +16,7 @@ export function Contact() {
           </p>
 
           <a
-            href="mailto:abenabram613@gmail.com?subject=Hello%20from%20it.imavious.org"
+            href="mailto:avious@avious.co?subject=Hello%20from%20it.imavious.org"
             className="group mt-12 flex flex-col gap-3 border-t-2 border-signal bg-char/30 p-8 transition-colors hover:bg-char/60 md:flex-row md:items-center md:justify-between"
           >
             <div className="flex flex-col gap-1">
@@ -24,7 +24,7 @@ export function Contact() {
               <span className="font-sans text-2xl font-medium text-bone md:text-3xl">
                 Start a conversation →
               </span>
-              <span className="font-mono text-sm text-ash">abenabram613@gmail.com</span>
+              <span className="font-mono text-sm text-ash">avious@avious.co</span>
             </div>
             <span className="label hidden md:block">Click to email</span>
           </a>
@@ -40,11 +40,13 @@ export function Contact() {
               <span className="font-mono text-sm text-bone">@AviouslyAvi ↗</span>
             </a>
             <a
-              href="tel:+14109290183"
+              href="https://www.linkedin.com/in/abenabram/"
+              target="_blank"
+              rel="noreferrer"
               className="group flex items-center justify-between gap-2 bg-ink p-5 transition-colors hover:bg-char"
             >
-              <span className="label group-hover:text-signal">Phone</span>
-              <span className="font-mono text-sm text-bone">410.929.0183</span>
+              <span className="label group-hover:text-signal">LinkedIn</span>
+              <span className="font-mono text-sm text-bone">Avi Ben-Abram ↗</span>
             </a>
           </div>
         </div>
