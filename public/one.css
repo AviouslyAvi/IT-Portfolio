@@ -46,6 +46,8 @@ main{position:relative;z-index:2;padding:0 32px 34svh}.js.door main{padding:0}
 .nums{margin-top:26px;display:grid;gap:16px}.nums div{display:grid;grid-template-columns:132px 1fr;gap:18px;align-items:center}.nums dt{font:650 40px/1 var(--head);letter-spacing:-.02em}.nums dd{color:var(--dim);line-height:1.4}
 .fix{margin-top:22px}.fix li{position:relative;padding:0 0 20px 32px;color:var(--dim)}.fix b{display:block;color:var(--ink);font-weight:600}.fix li::before{content:"";position:absolute;left:6px;top:8px;bottom:-8px;width:3px;background:#c65f1e}.fix li:last-child::before{display:none}.fix li:last-child{padding-bottom:0}.fix li::after{content:"";position:absolute;left:0;top:6px;width:15px;height:15px;border-radius:50%;background:var(--orange)}
 .coil{padding-top:26svh}.coils h2+.coil{padding-top:28px}.coil h3{font:650 25px/1.2 var(--head)}.coil li{margin-top:7px;color:var(--dim);transition:color .3s}
+/* only the words of the place you are at are bright */
+.live .coil,.live #recording [data-u]{opacity:.16;transition:opacity .55s}.live .coil.me,.live #recording [data-u].me{opacity:1}
 .quotes{display:grid;gap:34px;margin-top:30px}blockquote{font:650 25px/1.24 var(--head)}cite{display:block;margin-top:10px;font:400 17px/1.45 "Instrument Sans",system-ui,sans-serif;color:var(--dim)}
 .next{padding-top:22svh}.next h3.big{margin-top:0}
 .ch .tiny{font-size:14.5px;margin-top:22px}
