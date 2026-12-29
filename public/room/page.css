@@ -114,3 +114,6 @@ body:not(.ready) #dots,body:not(.ready) #cue,.flat #dots,.flat #cue,.brief #dots
 /* behind the door: nothing but the picture until we are in */
 header,nav,#dots,#cue,#words,#wait{transition:opacity .7s,visibility 0s}.away header,.away nav,.away #dots,.away #cue,.away #words{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s,visibility 0s .35s}.away #words .on{visibility:hidden}
 @media(max-height:560px){.tall #come{display:none}}
+
+/* the page in front has the words and the buttons */
+#words,header,nav,#dots,#cue,#shade,#stops,#wait,#stroll{display:none!important}#gl{touch-action:pan-y}

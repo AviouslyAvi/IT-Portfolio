@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  // The home page is a ready-made page in public/ (the hallway, the door and the 3D room behind it).
+  // The home page is a ready-made page in public/ (the door, and one page that scrolls through the 3D room).
   async rewrites() {
     return { beforeFiles: [{ source: "/", destination: "/index.html" }], afterFiles: [], fallback: [] };
   },
@@ -10,7 +10,7 @@ const nextConfig = {
       // The name changes whenever the content does, so it can be kept for good.
       { source: "/code/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
       // Pictures, light and songs: kept for a day, then checked in the background.
-      ...["/img/:f*", "/door/:f*", "/room/light/:f*", "/room/small/:f*", "/room/tex/:f*", "/room/songs/:f*"].map((source) => ({
+      ...["/img/:f*", "/stills/:f*", "/door/:f*", "/room/light/:f*", "/room/small/:f*", "/room/tex/:f*", "/room/songs/:f*"].map((source) => ({
         source,
         headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
       })),
