@@ -70,7 +70,7 @@ export default function ConvergenceCaseStudy() {
           <a href="/" className="-my-2 py-2 font-mono text-[11px] uppercase tracking-[0.2em] text-bone">
             imavious<span className="text-signal">.</span>org
           </a>
-          <a href="/#work" className="link-underline -my-2 py-2 px-1 font-mono text-[11px] uppercase tracking-[0.2em] text-bone">
+          <a href="/#it" className="link-underline -my-2 py-2 px-1 font-mono text-[11px] uppercase tracking-[0.2em] text-bone">
             All work
           </a>
         </div>
@@ -195,7 +195,7 @@ export default function ConvergenceCaseStudy() {
           >
             Try it as a guest <span aria-hidden>↗</span>
           </a>
-          <a href="/#contact" className="link-underline font-mono text-[11px] uppercase tracking-[0.2em] text-bone">
+          <a href="/#resume" className="link-underline font-mono text-[11px] uppercase tracking-[0.2em] text-bone">
             Ask me about it
           </a>
         </div>

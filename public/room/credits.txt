@@ -1,0 +1,2 @@
+Photo surfaces (wood, floor, wool, linen, plastic): Poly Haven (polyhaven.com) and ambientCG (ambientcg.com), both CC0, free to use without credit.
+3D drawing: three.js, MIT licence.

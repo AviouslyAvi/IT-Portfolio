@@ -35,14 +35,14 @@ export default function NotFound() {
             <span className="font-mono text-sm text-bone">it.imavious.org ↗</span>
           </Link>
           <Link
-            href="/#work"
+            href="/#it"
             className="group flex min-w-[220px] items-center justify-between gap-6 bg-ink p-5 transition-colors hover:bg-char"
           >
             <span className="label group-hover:text-signal">Work</span>
             <span className="font-mono text-sm text-bone">§ 02</span>
           </Link>
           <Link
-            href="/#contact"
+            href="/#resume"
             className="group flex min-w-[220px] items-center justify-between gap-6 bg-ink p-5 transition-colors hover:bg-char"
           >
             <span className="label group-hover:text-signal">Contact</span>
