@@ -1,2 +1,4 @@
 Photo surfaces (wood, floor, wool, linen, plastic): Poly Haven (polyhaven.com) and ambientCG (ambientcg.com), both CC0, free to use without credit.
+Guitar notes: Electric Guitar FSBS direct, FreePats (freepats.zenvoid.org), CC0.
+Bass notes: made from a recorded bass note of Avi's own.
 3D drawing: three.js, MIT licence.
