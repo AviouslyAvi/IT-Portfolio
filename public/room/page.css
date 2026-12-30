@@ -116,4 +116,4 @@ header,nav,#dots,#cue,#words,#wait{transition:opacity .7s,visibility 0s}.away he
 @media(max-height:560px){.tall #come{display:none}}
 
 /* the page in front has the words and the buttons */
-#words,header,nav,#dots,#cue,#shade,#stops,#wait,#stroll{display:none!important}#gl{touch-action:pan-y}
+#words,header,nav,#dots,#cue,#shade,#stops,#wait,#stroll{display:none!important}#gl{touch-action:pan-y}@media(hover:hover){.walk #tag{display:none}}
