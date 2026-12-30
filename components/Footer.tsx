@@ -12,9 +12,9 @@ export function Footer() {
           </span>
         </div>
         <div className="flex items-center gap-6 font-mono text-[11px] uppercase tracking-[0.18em] text-ash">
+          <a href="/privacy.html" className="-my-2 py-2 hover:text-signal">Privacy</a>
+          <a href="/credits.html" className="-my-2 py-2 hover:text-signal">Credits</a>
           <a href="#top" className="-my-2 py-2 hover:text-signal">Top ↑</a>
-          <span>Built in public</span>
-          <span>v0.1</span>
         </div>
       </div>
     </footer>
